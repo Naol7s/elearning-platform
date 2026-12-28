@@ -299,7 +299,7 @@ export default function Register({
           </div>
 
           <CardTitle className="text-2xl font-bold">
-            Create Your SyntaxCraft Account
+            Create Your Account
           </CardTitle>
 
           <p className="text-sm text-slate-400">
