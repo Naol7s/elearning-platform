@@ -2180,7 +2180,7 @@ import QuizAttemptHistory from "../pages/student/QuizAttemptHistory";
 import QuizAttemptDetails from "../pages/student/QuizAttemptDetails";
 import MyCertificates from "../pages/student/MyCertificates";
 import MyProgress from "../pages/student/MyProgress";
-import Profile from "../pages/student/Profile";
+import Profile from "../pages/student/profile";
 
 // Instructor pages
 import InstructorDashboard from "../pages/instructor/Dashboard";
